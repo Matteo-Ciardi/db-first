@@ -1,0 +1,14 @@
+Tabella per gestione macchine concessionario
+
+CARS
+
+ID_Car:         -- INT              -- UNIQUE, NOTNULL, AUTOINCREMENT, INDEX --PRIMARY KEY  
+BRAND:          -- VARCHAR(30)      -- NOTNULL
+MODEL:          -- VARCHAR(80)      -- NOTNULL, INDEX
+YEAR:           -- YEAR             -- NOTNULL
+KM:             -- MEDIUMINT        -- NOTNULL, DEFAULT(0)
+ENGINE:         -- VARCHAR(10)      -- NOTNULL, DEFAULT ''
+PRICE:          -- DECIMAL(10,2)    -- NOTNULL
+COLOR:          -- VARCHAR(20)      -- NOTNULL, DEFAULT ''
+TRANSMISSION:   -- VARCHAR(20)      -- NOTNULL, DEFAULT ''
+AVAILABLE:      -- VARCHAR(15)      -- NOTNULL, DEFAULT ''
